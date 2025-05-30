@@ -37,11 +37,11 @@ Jupyter Notebook es un entorno computacional que permite combinar código ejecut
 
 Se trabajó con dos fuentes de datos:
 
-- **`credit_dataset.csv`**: contiene información personal de los clientes como nombres, país, correo electrónico, saldo y fecha de suscripción.
+- **`customers-10000.csv`**: contiene información personal de los clientes como nombres, país, correo electrónico, saldo y fecha de suscripción.
 
-- **`transactions.db`** (tabla `transactions`): contiene los movimientos financieros por cliente, detallando fecha, depósitos, retiros y saldo.
+- **`bank.db`** : contiene los movimientos financieros por cliente, detallando fecha, depósitos, retiros y saldo.
 
-Ambos datasets fueron relacionados mediante la columna `Customer Id`. Esta clave fue incorporada de forma controlada al dataset de transacciones para facilitar su fusión con la base de clientes, permitiendo un análisis unificado. Esta decisión se tomó siguiendo buenas prácticas de integración de datos y conforme al ejemplo mostrado por el docente.
+Ambos datasets fueron relacionados mediante la columna `Customer Id`. Esta clave fue incorporada de forma controlada al dataset de transacciones para facilitar su fusión con la base de clientes, permitiendo un análisis unificado.
 
 ---
 
