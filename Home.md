@@ -70,7 +70,6 @@ Ambos datasets fueron relacionados mediante la columna `Customer Id`. Esta clave
 - **Top 10 Clientes por Depósitos/Retiros:** Barras horizontales para visualizar actividad.
 - **Distribución por País:** Muestra los países con mayor volumen financiero.
 - **Top 10 Clientes con Mayor Saldo Final:** Identifica los clientes con más fondos disponibles.
-- **Gráfico libre (Cliente VIP vs Frecuencia):** Visualización complementaria de clientes destacados.
 
 > Todas las visualizaciones fueron generadas con Bokeh y permiten interacción dinámica (hover, zoom, filtros).
 > Ejemplo de grafica
@@ -81,11 +80,9 @@ Ambos datasets fueron relacionados mediante la columna `Customer Id`. Esta clave
 
 ## 5. ✅ Conclusiones
 
-- La limpieza y estandarización de datos fue clave para asegurar la calidad del análisis.
 - Se identificó una fuerte concentración de depósitos y saldos en ciertos clientes y países.
-- Las visualizaciones permiten comunicar los hallazgos de forma clara y atractiva.
 - Bokeh demostró ser una herramienta poderosa para presentar datos financieros de manera interactiva.
-- Este ejercicio demuestra cómo la integración de fuentes diversas puede enriquecer el análisis en proyectos de inteligencia artificial aplicada.
+- Este ejercicio demuestra cómo la integración de fuentes diversas puede enriquecer el la variablilidad de datos para posteriores analisis.
 
 ---
 
