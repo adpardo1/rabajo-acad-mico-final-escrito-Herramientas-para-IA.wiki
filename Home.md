@@ -78,7 +78,7 @@ Ambos datasets fueron relacionados mediante la columna `Customer Id`. Esta clave
 
 ---
 
-## 5. ✅ Conclusiones
+## 5. Conclusiones
 
 - Se identificó una fuerte concentración de depósitos y saldos en ciertos clientes y países.
 - Bokeh demostró ser una herramienta poderosa para presentar datos financieros de manera interactiva.
